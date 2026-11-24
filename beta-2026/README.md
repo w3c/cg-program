@@ -18,18 +18,26 @@ The outcomes we seek through the beta are:
 
 ## Phases
 
+### Phase one (early 2026)
+
 We conducted a first beta test period in Q2-Q3 2026 by conducting a dozen interviews with developers and people in the policy space. These interviews led to updates to our [mockups](https://github.com/w3c/cg-program/tree/main/spec-mockups).
+
+### Phase two (late 2026 to mid-2027)
 
 A second beta phase, anticipated to start at TPAC 2026 (late October 2026), will focus on metadata management in the new system, but will also solicit input from a wider audience.
 
 In parallel with the redesign efforts, we plan to:
 
-* Create a new subdomain on w3.org where we will publish both snapshots and living CG specifications. This, in turn, will necessitate changes to the organization of the Community Group site (w3.org/community).
+* Create a new subdomain (**incubation.w3.org**) where we will publish both snapshots and living CG specifications. This, in turn, will necessitate changes to the organization of the Community Group site (w3.org/community). **Note:*** This subdomain will be live as we roll out new features, but will **change frequently** while in beta. We welcome your feedback at any time, but changes my superseded your suggestions. Please do not consider the content stable until W3C has formally announced the new site. 
 * Build new publication tools for CG Chairs to register specifications for publication.
 * Publish a new set of specification requirements (corresponding to the new designs) and validator that will facilitate publication.
 * Enhance CG group pages to include a list of registered specifications.
 
 We also plan to revise the [CG Process](https://github.com/w3c/cg-program/blob/main/proposals/cg-process.md) and expect to seek Member review of that revision before announcing it is live.
+
+### Launch
+
+We anticipate launching the new styles, site, and tooling by mid-2027.
 
 ## Resources
 
